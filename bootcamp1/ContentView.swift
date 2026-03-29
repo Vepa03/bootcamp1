@@ -9,15 +9,40 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-            Text("Hello, world!")
-            Text("Naber lan")
+        ZStack {
+            Image("background-plain")
+            VStack{
+                Spacer()
+                Image("logo")
+                Spacer()
+                HStack{
+                    Spacer()
+                    Image("card3")
+                    Spacer()
+                    Image("card11")
+                    Spacer()
+                }
+                Spacer()
+                Image("button")
+                Spacer()
+                HStack {
+                    Spacer()
+                    VStack{
+                        Text("Player").font(.headline)
+                        Text("0").font(.largeTitle)
+                    }
+                    Spacer()
+                    VStack{
+                        Text("CPU").font(.headline)
+                        Text("0").font(.largeTitle)
+                    }
+                    Spacer()
+                }
+                .foregroundStyle(.white)
+                Spacer()
+            }
         }
-        .padding()
+        
     }
 }
 
